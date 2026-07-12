@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Oroin小说馆｜欢迎在此相遇</title>
+  <meta name="description" content="肖金城与陶欣雨系列小说在线阅读站：童年白月光、成年重逢、番外篇。" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="site-bg">
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="返回首页">
+      <span class="brand-mark">✦</span>
+      <span>
+        <strong>Oroin小说馆</strong>
+        <small>火星地表之后</small>
+      </span>
+    </a>
+
+    <nav class="nav">
+      <a href="#home">首页</a>
+      <a href="#shelf">书架</a>
+      <a href="#reader">阅读</a>
+    </nav>
+
+    <button id="themeToggle" class="icon-btn" type="button" title="切换夜间模式">🌙</button>
+  </header>
+
+  <main>
+    <section id="home" class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">青春 · 白月光 · 成年重逢</p>
+        <h1>把那个夏天，写进后来的人生。</h1>
+        <p class="hero-text">
+          从金山路小学的转学初遇，到科技馆里红褐色的“火星地表”；
+          从毕业照里藏起来的十指相扣，到多年后终于不再隐藏的重逢。
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#shelf">开始阅读</a>
+          <button id="continueBtn" class="ghost-btn" type="button">继续上次阅读</button>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="book-cover">
+          <span>《火星地表之后》</span>
+        </div>
+        <div class="quote">
+          “所谓到家，并不是回到某一个地方，而是有人站在光里，朝你伸出手。”
+        </div>
+      </aside>
+    </section>
+
+    <section id="shelf" class="section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Library</p>
+          <h2>小说书架</h2>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索书名、人物、关键词..." />
+        </div>
+      </div>
+
+      <div id="bookGrid" class="book-grid" aria-live="polite"></div>
+    </section>
+
+    <section id="reader" class="reader-section section">
+      <div class="reader-shell">
+        <aside class="reader-sidebar">
+          <div class="reader-meta">
+            <p class="eyebrow">Now Reading</p>
+            <h2 id="readerTitle">请选择一本小说</h2>
+            <p id="readerDesc">从书架中选择作品后即可开始阅读。</p>
+          </div>
+
+          <div class="tool-panel">
+            <label>
+              字号
+              <input id="fontSize" type="range" min="16" max="26" value="19" />
+            </label>
+            <label>
+              行距
+              <input id="lineHeight" type="range" min="16" max="24" value="20" />
+            </label>
+          </div>
+
+          <div class="chapter-panel">
+            <div class="panel-title">目录 / 快速定位</div>
+            <div id="chapterList" class="chapter-list"></div>
+          </div>
+        </aside>
+
+        <article class="reader-card">
+          <div class="reader-toolbar">
+            <button id="prevChapter" class="mini-btn" type="button">上一节</button>
+            <div class="progress-wrap">
+              <div id="progressBar" class="progress-bar"></div>
+            </div>
+            <button id="nextChapter" class="mini-btn" type="button">下一节</button>
+          </div>
+
+          <div id="readerContent" class="reader-content">
+            <div class="empty-state">
+              <span>📖</span>
+              <h3>欢迎来到肖金城小说馆</h3>
+              <p>请选择一本小说。阅读时会自动保存进度，支持夜间模式、搜索和目录跳转。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 肖金城小说馆 · 静态阅读站</p>
+    <p>建议使用本地服务器打开：如 VS Code Live Server、Python http.server，或部署到任意静态托管平台。</p>
+  </footer>
+
+  <button id="backTop" class="back-top" type="button" title="回到顶部">↑</button>
+
+  <script src="./app.js"></script>
+</body>
+</html>
